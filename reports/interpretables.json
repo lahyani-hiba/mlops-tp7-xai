@@ -1,0 +1,51 @@
+{
+  "modeles": {
+    "Foret fraude@production": {
+      "f1": 0.8669,
+      "fraudes_detectees": 114,
+      "faux_positifs": 15,
+      "faux_negatifs": 20
+    },
+    "Logistique, montant brut": {
+      "f1": 0.7407,
+      "fraudes_detectees": 90,
+      "faux_positifs": 19,
+      "faux_negatifs": 44
+    },
+    "Logistique, log10(montant)": {
+      "f1": 0.8593,
+      "fraudes_detectees": 113,
+      "faux_positifs": 16,
+      "faux_negatifs": 21
+    },
+    "Arbre prof. 2 (4 feuilles)": {
+      "f1": 0.2293,
+      "fraudes_detectees": 18,
+      "faux_positifs": 5,
+      "faux_negatifs": 116
+    },
+    "Arbre prof. 3 (8 feuilles)": {
+      "f1": 0.5737,
+      "fraudes_detectees": 72,
+      "faux_positifs": 45,
+      "faux_negatifs": 62
+    },
+    "Arbre prof. 6 (50 feuilles)": {
+      "f1": 0.751,
+      "fraudes_detectees": 95,
+      "faux_positifs": 24,
+      "faux_negatifs": 39
+    },
+    "Arbre prof. None (206 feuilles)": {
+      "f1": 0.7556,
+      "fraudes_detectees": 102,
+      "faux_positifs": 34,
+      "faux_negatifs": 32
+    }
+  },
+  "arbre_profondeur_3": "|--- montant <= 1505.68\n|   |--- freq_24h <= 6.50\n|   |   |--- nuit <= 0.50\n|   |   |   |--- class: 0\n|   |   |--- nuit >  0.50\n|   |   |   |--- class: 0\n|   |--- freq_24h >  6.50\n|   |   |--- montant <= 371.88\n|   |   |   |--- class: 0\n|   |   |--- montant >  371.88\n|   |   |   |--- class: 0\n|--- montant >  1505.68\n|   |--- nuit <= 0.50\n|   |   |--- anciennete <= 69.50\n|   |   |   |--- class: 1\n|   |   |--- anciennete >  69.50\n|   |   |   |--- class: 0\n|   |--- nuit >  0.50\n|   |   |--- anciennete <= 64.00\n|   |   |   |--- class: 1\n|   |   |--- anciennete >  64.00\n|   |   |   |--- class: 1\n",
+  "benali": {
+    "feuille": 13,
+    "score": 0.9830508474576272
+  }
+}
